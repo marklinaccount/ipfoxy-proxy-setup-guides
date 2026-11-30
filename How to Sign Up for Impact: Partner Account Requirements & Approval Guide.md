@@ -47,7 +47,7 @@ If you plan to use your own website, make sure it is accessible and includes an 
 
 An unstable network during registration may cause pages to fail to load, verification codes to time out, or registration details to be submitted incorrectly. Impact also uses your current IP address to prefill your country, time zone, and currency. An inaccurate IP location may therefore result in incorrect account information.
 
-For users who manage affiliate marketing activities and promotional accounts over the long term, a stable network environment is also important. For example, [**IPFoxy**](https://app.ipfoxy.com/login?source=Github?Sign Up for Impact) residential proxies have network attribution characteristics that more closely resemble those of real user connections compared with standard data center proxies. They can be used for everyday browsing and account management.
+For users who manage affiliate marketing activities and promotional accounts over the long term, a stable network environment is also important. For example, [**IPFoxy**](https://app.ipfoxy.com/login?source=Github?Impact) residential proxies have network attribution characteristics that more closely resemble those of real user connections compared with standard data center proxies. They can be used for everyday browsing and account management.
 
 You can also use the official **IPFoxy Proxy Manager** extension to configure and manage proxies directly in your local browser environment. This makes registration and subsequent account management more convenient while reducing disruptions caused by frequent network changes.
 
